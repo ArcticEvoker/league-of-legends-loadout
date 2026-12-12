@@ -1,0 +1,9 @@
+name: sh-rxn3d07fa2
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# m8qt-6595
