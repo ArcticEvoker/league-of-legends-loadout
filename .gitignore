@@ -1,0 +1,8 @@
+# rxn3-d07fa2
+.DS_Store
+*.tsbuildinfo
+.bundle/
+*.gem
+luac.out
+node_modules/
+# j2w3-f20f
