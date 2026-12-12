@@ -1,0 +1,15 @@
+{
+  "build": "rxn3-d07fa2",
+  "stack": [
+    "lua",
+    "ruby",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 498,
+  "rev": "33s3-a392"
+}
