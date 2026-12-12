@@ -1,0 +1,5 @@
+# league-of-legends-loadout gems (build rxn3-d07fa2)
+source "https://rubygems.org"
+
+gem "minitest"
+# rarp-8347
